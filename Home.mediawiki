@@ -103,6 +103,4 @@ Each game will have its own method of user interface with game-specific features
 
 3.5 Technology - This project will use Unity as a framework for developing both the user interface as well as each of the games. 
 
-
-
 Wiki created by Gerardo, Quinton, Marc, Robert and Andy
