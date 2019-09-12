@@ -7,7 +7,17 @@ List of features:
 ***Tetris
 ***Puzzle Bobble
 ***Chess
+****Menu
+*****Sound Fx On\Off
+*****Music On\Off
+*****Color Choice
+*****Ai or Just Easy, Medium, or Had Difficulty
 ***Checkers
+****Menu
+*****Sound Fx On\Off
+*****Music On\Off
+*****Color Choice
+*****Difficulty i.e. Easy, Medium, or Hard.... or just an Ai
 ***Snake
 ****Menu
 *****Sound Fx On\Off
