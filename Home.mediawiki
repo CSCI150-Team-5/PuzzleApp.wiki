@@ -31,11 +31,13 @@ List of features:
 *****Allow Notes On\Off
 *****Auto Highlight Errors On\Off
 ***Picross
+****Premade puzzles
+****Randomized puzzles
 ****Menu
 *****Sound Fx On\Off
 *****Music On\Off
 *****Touch controls or buttons
-*****Bulk selection mode?
+*****A cursor mode that's 3 by 3 rather than a single square
 ****Hints
 ****Zooming in
 ***Minesweeper
@@ -43,7 +45,7 @@ List of features:
 *****Sound Fx On\Off
 *****Music On\Off
 *****Touch controls or buttons
-*****Bulk selection mode?
+*****A cursor mode that's 3 by 3 rather than a single square
 ***Pinball
 ****Menu
 *****Sound Fx On\Off
