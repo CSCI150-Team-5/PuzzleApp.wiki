@@ -67,4 +67,4 @@ List of features:
 **Master Settings
 ***Sound Fx On\Off
 ***Music On\Off
-***Touch Screen/Button Configuration
+***Swap between Touch Screen/Controls
