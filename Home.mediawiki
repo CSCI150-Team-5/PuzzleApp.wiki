@@ -22,6 +22,8 @@ List of features:
 *****Auto Highlight Errors On\Off
 ***Picross
 ***Minesweeper
+***Pinball
+***Free Flow
 **Gauntlet
 **Master Settings
 ***Sound Fx On\Off
