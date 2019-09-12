@@ -45,7 +45,17 @@ List of features:
 *****Touch controls or buttons
 *****Bulk selection mode?
 ***Pinball
+****Menu
+*****Sound Fx On\Off
+*****Music On\Off
+*****Ball Speed modifications
+*****Physics Mod
 ***Free Flow
+****Menu
+*****Sound Fx On\Off
+*****Music On\Off
+*****Randomizer
+*****Timer settings
 **Gauntlet
 **Master Settings
 ***Sound Fx On\Off
