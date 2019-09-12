@@ -3,7 +3,7 @@ Welcome to the PuzzleApp wiki!
 List of features:
 *Splash Screen
 *Menu Page
-**Play Game
+**Select Game (Carousel)
 ***Tetris
 ***Puzzle Bobble
 ***Chess
