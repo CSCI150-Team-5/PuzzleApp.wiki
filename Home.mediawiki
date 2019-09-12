@@ -1,5 +1,6 @@
 3. Specific Requirements This section contains all of the functional and quality requirements of the system. It gives a detailed description of the system and all its features.
 3.1 External Interface Requirements This section provides a detailed description of all inputs into and outputs from the system.
+
 3.1.1 User Interface
 Upon opening the app the user will be presented with iconographic representations of each game. The most recently played game will be in the front. These will be displayed in a pseudo-3D carousel style, where the currently selected game is in front, and other games are seemingly slightly deeper deeper into the screen. Pressing on the carousel and moving left or right will spin the carousel to bring the desired game to the forefront. Clicking on the game are forefront of the carousel will launch the forefront game. Clicking on the sides of the carousel, or dragging the carousel, will rotate the carousel. Depending on Player’s preference of touch screen or button controls, rotation of carousel menu shall be locked to those settings only.
 Below the carousel will be a button for launching the gauntlet mode. Upon launch of Gauntlet Mode, all games shall be set to random, and before you play the game, you are given the option to choose your difficulty and once said difficulty is set, the game mode will launch upon selection.
