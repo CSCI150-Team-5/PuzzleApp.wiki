@@ -21,7 +21,18 @@ List of features:
 *****Allow Notes On\Off
 *****Auto Highlight Errors On\Off
 ***Picross
+****Menu
+*****Sound Fx On\Off
+*****Music On\Off
+*****Touch controls or buttons
+*****Bulk selection mode?
+****Hints
 ***Minesweeper
+****Menu
+*****Sound Fx On\Off
+*****Music On\Off
+*****Touch controls or buttons
+*****Bulk selection mode?
 ***Pinball
 ***Free Flow
 **Gauntlet
