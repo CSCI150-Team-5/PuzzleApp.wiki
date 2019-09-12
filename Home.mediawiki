@@ -67,8 +67,8 @@ List of features:
 *****Music On\Off
 *****Randomizer
 *****Timer settings
-**Gauntlet
-***Level Difficulty
+**Gauntlet Mode, a mode where you play smaller versions of the other games, in a fast pace sequential gauntlet.
+***Level Difficulty, where higher difficulty gives you much less time per puzzle
 ****Easy
 ****Normal
 ****Hard
