@@ -75,6 +75,7 @@ List of features:
 ****Normal
 ****Hard
 ****Lunatic (Unlockable)
+****Counts upward for highscore
 **Master Settings
 ***Sound Fx On\Off
 ***Music On\Off
