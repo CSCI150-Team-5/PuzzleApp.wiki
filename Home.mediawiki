@@ -27,6 +27,7 @@ List of features:
 *****Touch controls or buttons
 *****Bulk selection mode?
 ****Hints
+****Zooming in
 ***Minesweeper
 ****Menu
 *****Sound Fx On\Off
