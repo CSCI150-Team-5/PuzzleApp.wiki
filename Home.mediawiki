@@ -10,8 +10,6 @@ List of features:
 *****Music On/Off
 *****Order set of Teterminos (Research)
 *****Palette Swap
-*****Fast Pace Russian Music
-*****Slow Pace Classical Music
 ***Puzzle Bobble
 ****Menu
 *****Sound Fx On/Off
@@ -50,7 +48,7 @@ List of features:
 *****Touch controls or buttons
 *****A cursor mode that's 3 by 3 rather than a single square
 ****Hints
-****Zooming in
+****The option to zoom in, which will be useful for larger puzzles especially in touch mode.
 ***Minesweeper
 ****Menu
 *****Sound Fx On\Off
