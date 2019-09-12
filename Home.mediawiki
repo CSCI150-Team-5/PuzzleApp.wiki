@@ -15,6 +15,7 @@ List of features:
 *****Sound Fx On/Off
 *****Music On/Off
 *****Reticle Pointer On/Off
+*****Skip Level
 ***Chess
 ****Menu
 *****Sound Fx On\Off
