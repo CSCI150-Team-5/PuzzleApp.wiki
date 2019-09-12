@@ -9,6 +9,8 @@ List of features:
 -	Chess
 -	Checkers
 -	Snake
+-	pinball
+-	flow free
 i.	Menu
 1.	Sound Fx On\Off
 2.	Music On\Off
