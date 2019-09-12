@@ -5,7 +5,16 @@ List of features:
 *Menu Page
 **Select Game (Carousel)
 ***Tetris
+****Menu
+*****Sound Fx On/Off
+*****Music On/Off
+*****Order set of Teterminos (Research)
+*****Palette Swap
 ***Puzzle Bobble
+****Menu
+*****Sound Fx On/Off
+*****Music On/Off
+*****Reticle Pointer On/Off
 ***Chess
 ****Menu
 *****Sound Fx On\Off
