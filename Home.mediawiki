@@ -57,6 +57,11 @@ List of features:
 *****Randomizer
 *****Timer settings
 **Gauntlet
+***Level Difficulty
+****Easy
+****Normal
+****Hard
+****Lunatic (Unlockable)
 **Master Settings
 ***Sound Fx On\Off
 ***Music On\Off
