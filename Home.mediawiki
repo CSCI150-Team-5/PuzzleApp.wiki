@@ -10,6 +10,8 @@ List of features:
 *****Music On/Off
 *****Order set of Teterminos (Research)
 *****Palette Swap
+*****Fast Pace Russian Music
+*****Slow Pace Classical Music
 ***Puzzle Bobble
 ****Menu
 *****Sound Fx On/Off
