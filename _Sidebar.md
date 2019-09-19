@@ -1,2 +1,2 @@
-*[[Home]]
-*[[Wireframe]]
+[[Home]]<br/>
+[[Wireframe]]
