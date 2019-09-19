@@ -116,8 +116,6 @@ Each game will have its own method of user interface with game-specific features
 *Music On\Off
 *Credits
 
-3.5 Technology - This project will use Unity as a framework for developing both the user interface as well as each of the games, using C#.
+3.5 Technology - This project will use Unity as a framework for developing both the user interface as well as each of the games, using C#. It will be deployed on iOS and Android.
 
 Wiki created by Gerardo, Quinton, Marc, Robert and Andy
-
-Wireframe Link
