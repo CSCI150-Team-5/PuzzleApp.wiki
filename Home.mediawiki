@@ -67,6 +67,7 @@ Each game will have its own method of user interface with game-specific features
 3.2.7.1 Menu
 *Sound Fx On\Off
 *Music On\Off
+*Undo and Redo
 *Allow Notes On\Off
 *Touch controls where you touch buttons to switch between filling in or marking, and then click directly on the puzzle to make changes.
 *Button controls where rather than clicking directly on the puzzle, you click left right up down to move your cursor, and you touch buttons to fill in or mark.
