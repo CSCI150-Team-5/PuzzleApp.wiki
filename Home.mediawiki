@@ -92,7 +92,7 @@ Each game will have its own method of user interface with game-specific features
 *A cursor mode that's 3 by 3 rather than a single square, where you still only mark the middle square of the cursor, but if there are assumptions that can easily be made about the adjacent squares, it auto-fills them.
 
 
-3.2.9 Pinball - Classic pinball game. The player controls a ball launcher and two paddles near the bottom of the pinball machine. Once the player launches the ball the player must keep the ball from falling through the area between the paddles by hitting the ball back up towards the upper part of the play area. Points are given for object hit by the ball.
+3.2.9 Pinball - A classic pinball game. The player controls a ball launcher and two paddles near the bottom of the pinball machine. Once the player launches the ball the player must keep the ball from falling through the area between the paddles by hitting the ball back up towards the upper part of the play area. Points are given for object hit by the ball.
 
 3.2.9.1 Menu
 *Sound Fx On\Off
@@ -107,20 +107,20 @@ Each game will have its own method of user interface with game-specific features
 *Randomizer
 *Timer settings
  
-3.3 Gauntlet Mode, a mode where you play smaller versions of the other games, in a fast paced sequential gauntlet
+3.3 Gauntlet Mode, a mode where you play smaller versions of the other games, in a fast-paced sequential gauntlet
 
 3.3.1 Menu
 *Level Difficulty, where higher difficulty gives you much less time per puzzle
 **Easy
 **Normal
 **Hard
-**Lunatic (Unlockable) - This mode shall be locked until certain achievements are met, and Lunatic shall take the challenge one step further by reducing the timer to a time where fast reflexes are required. Discretion is advised...
+**Lunatic (Unlockable) - This mode shall be locked until certain achievements are met, and Lunatic shall take the challenge one step further by reducing the timer for each game to ludicrous levels. Discretion is advised...
  
 3.4 Master Settings Menu
 *Sound Fx On\Off
 *Music On\Off
 *Credits
 
-3.5 Technology - This project will use Unity as a framework for developing both the user interface as well as each of the games, using C#. It will be deployed on iOS and Android.
+3.5 Technology - This project will use Unity as a framework for developing both the user interface as well as each of the games, using C# (4). It will be deployed on iOS and Android (13).
 
-Wiki created by Gerardo, Quinton, Marc, Robert and Andy
+Wiki created by Gerardo, Quinton, Marc, Robert, and Andy
