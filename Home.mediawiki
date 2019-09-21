@@ -3,9 +3,14 @@
 
 3.1.1 User Interface
 Upon opening the app the user will be presented with iconographic representations of each game. The most recently played game will be in the front. These will be displayed in a pseudo-3D carousel style, where the currently selected game is in front, and other games are seemingly slightly deeper deeper into the screen. Pressing on the carousel and moving left or right will spin the carousel to bring the desired game to the forefront. Clicking on the game are forefront of the carousel will launch the forefront game. Clicking on the sides of the carousel, or dragging the carousel, will rotate the carousel. Depending on Player’s preference of touch screen or button controls, rotation of carousel menu shall be locked to those settings only.
+
 Below the carousel will be a button for launching the gauntlet mode. Upon launch of Gauntlet Mode, all games shall be set to random, and before you play the game, you are given the option to choose your difficulty and once said difficulty is set, the game mode will launch upon selection.
 Below those will be checkboxes for turning on or off the music and SFX across the entire app, there will be further controls for controlling music and SFX for each individual game, rather than across the whole app.
-Each game will have its own method of user interface with game-specific features and game modes, but all will include a menu allowing for modifying relevant features of that game, turning on and off the music and sound fx of that game only, and returning to the main menu.
+Each game will have its own method of user interface with game-specific features and game modes, but all will include a menu allowing for modifying relevant features of that game, turning on and off the music and sound fx of that game only, and returning to the main menu. 
+
+Upon develpment, we will be implement a usage of a doubly (or circular) linked list for the carousel game list to keep the game from reaching the end of the list itself. Options shall be done using a menu function, simple or complex, and creating sublevels of each menu that will be transverse into the game menu. Each game mode shall have a smaller version of the menu options, but shall be given limited options that will only effect that game only. 
+
+(Edited on 09/20/19 by Gerardo at 11:00PM. Comment suggestion by Adrian)
 
 3.2 The Games. This section will describe each of the individual games
 
