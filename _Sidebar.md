@@ -1,2 +1,2 @@
 [[Home]]<br/>
-[[Wireframe (6)]]
+[[Wireframe]]
