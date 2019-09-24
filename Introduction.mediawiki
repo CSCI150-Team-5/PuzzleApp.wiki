@@ -9,4 +9,5 @@
 
 * Ideas considered for version 2 include a points system, internet connectivity for leaderboards and ads, and multiplayer across Bluetooth, wifi, and internet.
 
+
 Introduction Page created by Gerardo Gonzalez, Edits made by Marc, Andy, Quinton, and Robert. 
