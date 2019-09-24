@@ -1,10 +1,20 @@
-*Row 1: Change made.
-*Row 2: Agree and disagree.
-*Row 3: Added to the bottom of [[Specific Requirements]].
-*Row 4: Good suggestion, we are restructuring onto separate pages.
-*Row 5: We removed the link to Lucidchart and instead uploaded an image and created its own dedicated page for it.
-*Row 6: We already had that information present.
-*Row 7: We already had that charted out in the wireframe.
-*Row 9: Unsure what they mean.
-*Row 10: Thank you.
-*Row 12: Clarified in [[Specific Requirements]].
+*Row 1: "missing comma in section 3.2.2 after mascots."
+**Change made.
+*Row 2: "lot of information on Games however not alot of information on implementation"
+**Agree and disagree.
+*Row 3: "what are the languages that will be used"
+**Added to the bottom of [[Specific Requirements]].
+*Row 4: "The wiki could use formatting to show and break up the different sections."
+**Good suggestion, we are restructuring onto separate pages.
+*Row 5: "Lucidchart link is an invitation to view the wirefame and requires an account. An embedded chart in github would be preferred."
+**We removed the link to Lucidchart and instead uploaded an image and created its own dedicated page for it.
+*Row 6: "For the user interface what will you be using to implement"
+**We already had that information present.
+*Row 7: "How will the menus be implemented.. such as is every game having its own specific menu?"
+**We already had that charted out in the wireframe.
+*Row 9: "Sensational, however does the wiki need to have the complete bio for every game?"
+**Unsure what they mean.
+*Row 10: "Wireframe is cool"
+**Thank you.
+*Row 12: "is the app  adriod, ios, or both."
+**Clarified in [[Specific Requirements]].
