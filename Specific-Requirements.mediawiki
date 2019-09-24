@@ -14,9 +14,10 @@ Each game will have its own method of user interface with game-specific features
 *(Edited on 09/20/19 by Gerardo at 11:00PM. Comment suggestion by Adrian)
 
 3.2 The Games. This section will describe each of the individual games
-<br/><br/>
+<br/>
 3.2.1 [[Tetris]]
-<br/><br/>
+<br/>
+
 3.2.2 [[Puzzle Bobble]]
 
 3.2.3 [[Chess]]
