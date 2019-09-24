@@ -15,13 +15,7 @@ Each game will have its own method of user interface with game-specific features
 
 3.2 The Games. This section will describe each of the individual games
 
-3.2.1 Tetris - Gerardo - Created by Soviet Russian Software Engineer, Alexey Pajitnov, this iconic and classic game has you drop sets of tetrominoes into a stack, and clearing rows of tetrominoes to reset the empty stack based on what rows were cleared off. 
-
-3.2.1.1 Menu
-*Sound Fx On/Off
-*Music On/Off
-*Order set of Teterminos On/Off (Research)
-*Palette Swap
+3.2.1 [[Tetris]]
 
 3.2.2 Puzzle Bobble - Gerardo - Created by Taito Corp., a subsidiary of Square Enix, this game is based on matching tiles. It holds immense popularity on the mobile market. Game consists of mascots, dinosaurs, Bub and Bob, whose original mission was to save their girlfriends from the antagonist, “Baron Von Blubba.” (1)
 
