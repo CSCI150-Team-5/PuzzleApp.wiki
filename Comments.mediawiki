@@ -1,0 +1,10 @@
+*Row 1: Change made.
+*Row 2: Agree and disagree.
+*Row 3: Added to the bottom of [[Specific Requirements]].
+*Row 4: Good suggestion, we are restructuring onto separate pages.
+*Row 5: We removed the link to Lucidchart and instead uploaded an image and created its own dedicated page for it.
+*Row 6: We already had that information present.
+*Row 7: We already had that charted out in the wireframe.
+*Row 9: Unsure what they mean.
+*Row 10: Thank you.
+*Row 12: Clarified in [[Specific Requirements]].
