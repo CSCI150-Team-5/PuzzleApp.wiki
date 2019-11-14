@@ -44,7 +44,12 @@ Each game will have its own method of user interface with game-specific features
 
 3.5 Technology - This project will use Unity as a framework for developing both the user interface as well as each of the games, using C# (4). It will be deployed on iOS and Android (13).
 
+== Tools/Technologies ==
+Unity: A C# Script Game Engine that anyone can edit and create game projects
+Unity Remote 5: An Android app that acts more as a preview of how the final product shall play out.
+
 == Nonfunctional Requirements ==
+
 ID: NFR1<br/>
 <b>TITLE: Portability</b><br/>
 DESC: Game shall only be limited to mobile devices that will recognize by iOS and Android systems<br/>
