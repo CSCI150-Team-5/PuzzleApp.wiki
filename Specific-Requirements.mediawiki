@@ -56,8 +56,13 @@ DESC: Game shall only be limited to mobile devices that will recognize by iOS an
 DEP: NONE<br/>
 
 ID: NFR2<br/>
-<b>TITLE: Accessibility<b><br/>
+<b>TITLE: Accessibility</b><br/>
 DESC: What are the kind of devices that is needed to be compatible?<br/>
 DEP: NFR1<br/>
+
+ID: NFR2<br/>
+<b>TITLE: Security</b><br/>
+DESC: Game shall not have a maximum security and anyone can have easy access to play the game for free<br/>
+DEP: NONE<br/>
 
 Wiki created by Gerardo, Quinton, Marc, Robert, and Andy
