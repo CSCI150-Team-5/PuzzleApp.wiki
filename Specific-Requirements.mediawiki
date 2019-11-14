@@ -50,19 +50,19 @@ Unity Remote 5: An Android app that acts more as a preview of how the final prod
 
 == Nonfunctional Requirements ==
 
-ID: NFR1<br/>
+<b>ID: NFR1</b><br/>
 <b>TITLE: Portability</b><br/>
-DESC: Game shall only be limited to mobile devices that will recognize by iOS and Android systems<br/>
+DESC: The app is only compatible with devices running an iOS or Android operating system that is supported by the version of unity the app is compiled on.<br/>
 DEP: NONE<br/>
 
-ID: NFR2<br/>
-<b>TITLE: Accessibility</b><br/>
-DESC: What are the kind of devices that is needed to be compatible?<br/>
-DEP: NFR1<br/>
+<b>ID: NFR2</b><br/>
+TITLE: Accessibility</b><br/>
+DESC: <br/>
+DEP: <br/>
 
-ID: NFR3<br/>
-<b>TITLE: Security</b><br/>
-DESC: Game shall not have a maximum security and anyone can have easy access to play the game for free<br/>
+<b>ID: NFR3</b><br/>
+TITLE: Security<br/>
+DESC: The app has minimal security measures.<br/>
 DEP: NONE<br/>
 
-Wiki created by Gerardo, Quinton, Marc, Robert, and Andy
+Wiki created by Gerardo, Quinton, Marc, Robert, and Andy.
