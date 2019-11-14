@@ -60,7 +60,7 @@ ID: NFR2<br/>
 DESC: What are the kind of devices that is needed to be compatible?<br/>
 DEP: NFR1<br/>
 
-ID: NFR2<br/>
+ID: NFR3<br/>
 <b>TITLE: Security</b><br/>
 DESC: Game shall not have a maximum security and anyone can have easy access to play the game for free<br/>
 DEP: NONE<br/>
