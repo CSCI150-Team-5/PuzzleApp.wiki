@@ -47,7 +47,7 @@ Each game will have its own method of user interface with game-specific features
 == Nonfunctional Requirements ==
 ID: NFR1<br/>
 <b>TITLE: Portability</b><br/>
-DESC: <br/>
+DESC: Game shall only be limited to mobile devices that will recognize by iOS and Android systems.<br/>
 DEP: NONE<br/>
 
 
