@@ -1,6 +1,6 @@
 The developers of this project as well as contributors to this wiki are:
-*acmoua (Andy)
-*Gerry300 (Gerardo)
-*MarcHerdman (Marc)
-*Quizznos (Quinton)
-*roberthov (Robert)
+*[https://github.com/acmoua acmoua] (Andy)
+*[https://github.com/Gerry300 Gerry300] (Gerardo)
+*[https://github.com/MarcHerdman MarcHerdman] (Marc)
+*[https://github.com/Quizznos Quizznos] (Quinton)
+*[https://github.com/roberthov roberthov] (Robert)
