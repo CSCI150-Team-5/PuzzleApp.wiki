@@ -64,5 +64,3 @@ DEP: <br/>
 TITLE: Security<br/>
 DESC: The app has minimal security measures.<br/>
 DEP: NONE<br/>
-
-Wiki created by Gerardo, Quinton, Marc, Robert, and Andy.
