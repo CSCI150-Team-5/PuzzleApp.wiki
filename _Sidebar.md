@@ -5,4 +5,5 @@
 [[Wireframe]]<br/>
 [[Use Case Diagram]]<br/>
 [[Class Diagram]]<br/>
-[[Comments]]
+[[Comments]]<br/>
+[[Credits]]
