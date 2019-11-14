@@ -3,4 +3,4 @@ The developers of this project as well as contributors to this wiki are:
 *[https://github.com/Gerry300 Gerry300] (Gerardo)
 *[https://github.com/MarcHerdman MarcHerdman] (Marc)
 *[https://github.com/Quizznos Quizznos] (Quinton)
-*[https://github.com/roberthov roberthov] (Robert)
+*[https://github.com/roberthov roberthov] (Robert Hovanesian)
