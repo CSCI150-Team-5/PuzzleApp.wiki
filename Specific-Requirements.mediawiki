@@ -58,9 +58,14 @@ DEP: NONE<br/>
 <b>ID: NFR2</b><br/>
 TITLE: Accessibility</b><br/>
 DESC: <br/>
-DEP: <br/>
+DEP: NFR1<br/>
 
 <b>ID: NFR3</b><br/>
 TITLE: Security<br/>
 DESC: The app has minimal security measures.<br/>
 DEP: NONE<br/>
+
+<b>ID: NFR4</b><br/>
+TITLE: Language<br/>
+DESC: The computer language that is written to create the games as a whole. All games are written in C#<br/>
+DEP: NFR1 AND NFR2<br/>
