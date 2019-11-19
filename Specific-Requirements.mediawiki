@@ -50,83 +50,88 @@ Unity Remote 5: An Android app that acts more as a preview of how the final prod
 
 == Functional Requirements ==
 <b>ID: FR1</b><br/>
-<b>TITLE: Browse Game Menu<br/>
-DESC: At the start of the game, you are automatically jump into the game menu<br/>
+<b>TITLE: Access game on android and ios devices<br/>
+DESC: User should be able to open game application on any android or iOS mobile device when selecting game app.<br/>
 DEP: NONE<br/>
 
 <b>ID: FR2</b><br/>
-<b>TITLE: Play Tetris<br/>
-DESC: You can play Tetris immediately<br/>
+<b>TITLE: Browse Game Menu<br/>
+DESC: Given that the game successfully launches, the user should be able to access menu screen containing all games available for play.<br/>
 DEP: FR1<br/>
 
 <b>ID: FR3</b><br/>
-<b>TITLE: Play Puzzle Bobble<br/>
-DESC: You can play Puzzle Bobble immediately<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Tetris<br/>
+DESC: Given user accesses game menu and selects tetris, they will be taken to the tetris game and be able to play tetris.<br/>
+DEP: FR2<br/>
 
-<b>ID: FR4</b><br/>
-<b>TITLE: Play Pinball<br/>
-DESC: Hop into Pinball and play to win<br/>
-DEP: FR1<br/>
+<b>ID: FR3</b><br/>
+<b>TITLE: Play Puzzle Bobble<br/>
+DESC: Given user accesses game menu and selects Puzzle Bobble, they will be taken to the Puzzle Bobble game and be able to play Puzzle Bobble.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR5</b><br/>
-<b>TITLE: Play Free Flow<br/>
-DESC: Connect the dots and complete the puzzle<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Pinball<br/>
+DESC: Given user accesses game menu and selects Pinball, they will be taken to the Pinball game and be able to play Pinball.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR6</b><br/>
-<b>TITLE: Play Picross<br/>
-DESC: Think carefully on this, or else you will find errors in your image<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Free Flow<br/>
+DESC: Given user accesses game menu and selects Free Flow, they will be taken to the Free Flow game and be able to play Free Flow.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR7</b><br/>
-<b>TITLE: Play Snake<br/>
-DESC: Feed your snake and keep it from breaking free<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Picross<br/>
+DESC: Given user accesses game menu and selects Picross, they will be taken to the Picross game and be able to play Picross.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR8</b><br/>
-<b>TITLE: Play Sudoku<br/>
-DESC: Think and Play on where the numbers are placed correctly<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Snake<br/>
+DESC: Given user accesses game menu and selects Snake, they will be taken to the Snake game and be able to play Snake.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR9</b><br/>
-<b>TITLE: Play Minesweeper<br/>
-DESC: You are the captain of your navy, but you need to navigate yourself away from the mines<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Sudoku<br/>
+DESC: Given user accesses game menu and selects Sudoku, they will be taken to the Sudoku game and be able to play Sudoku.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR10</b><br/>
-<b>TITLE: Play Checkers<br/>
-DESC: Play against the AI and outsmart your opponent to win<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Minesweeper<br/>
+DESC: Given user accesses game menu and selects Minesweeper, they will be taken to the Minesweeper game and be able to play Minesweeper.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR11</b><br/>
-<b>TITLE: Play Chess<br/>
-DESC: Against the AI, you are the commander of a blazing army<br/>
-DEP: FR1<br/>
+<b>TITLE: Play Checkers<br/>
+DESC: Given user accesses game menu and selects Checkers, they will be taken to the Checkers game and be able to play Checkers.<br/>
+DEP: FR2<br/>
 
 <b>ID: FR12</b><br/>
+<b>TITLE: Play Chess<br/>
+DESC: Given user accesses game menu and selects Chess, they will be taken to the Chess game and be able to play Chess.<br/>
+DEP: FR2<br/>
+
+<b>ID: FR13</b><br/>
 <b>TITLE: Options<br/>
-DESC: You have the preference to change anything to your liking<br/>
-DEP: FR2-FR11<br/>
+DESC: Once user access a game, they will then be able to access an options menu that can control game attributes. <br/>
+DEP: FR3-FR12<br/>
 
 == Nonfunctional Requirements ==
 
 <b>ID: NFR1</b><br/>
 <b>TITLE: Portability</b><br/>
-DESC: The app is only compatible with devices running an iOS or Android operating system that is supported by the version of unity the app is compiled on.<br/>
-DEP: NONE<br/>
+DESC: The app is compatible with devices running an iOS or Android operating system that is supported by the 2019.2.8f1 version of unity. Can be easily ported to a variety of operating system due to unity's framework.<br/>
+DEP: NONE <br/> 
 
 <b>ID: NFR2</b><br/>
-TITLE: Accessibility</b><br/>
-DESC: <br/>
-DEP: NFR1<br/>
+TITLE: Efficiency <br/>
+DESC: All games should load in 2 seconds or less. <br/>
+DEP: NONE<br/>
 
 <b>ID: NFR3</b><br/>
-TITLE: Security<br/>
-DESC: The app has minimal security measures.<br/>
+TITLE: Confidentiality<br/>
+DESC: Game will not retain or retrieve any user information from device. <br/>
 DEP: NONE<br/>
 
 <b>ID: NFR4</b><br/>
 TITLE: Language<br/>
 DESC: The computer language that is written to create the games as a whole. All games are written in C#<br/>
-DEP: NFR1 AND NFR2<br/>
+DEP: NFR1 <br/>
