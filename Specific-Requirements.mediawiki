@@ -48,6 +48,62 @@ Each game will have its own method of user interface with game-specific features
 Unity: A C# Script Game Engine that anyone can edit and create game projects <br/>
 Unity Remote 5: An Android app that acts more as a preview of how the final product shall play out <br/>
 
+== Functional Requirements ==
+<b>ID: FR1</b><br/>
+<b>TITLE: Browse Game Menu<br/>
+DESC: At the start of the game, you are automatically jump into the game menu<br/>
+DEP: NONE<br/>
+
+<b>ID: FR2</b><br/>
+<b>TITLE: Play Tetris<br/>
+DESC: You can play Tetris immediately<br/>
+DEP: FR1<br/>
+
+<b>ID: FR3</b><br/>
+<b>TITLE: Play Puzzle Bobble<br/>
+DESC: You can play Puzzle Bobble immediately<br/>
+DEP: FR1<br/>
+
+<b>ID: FR4</b><br/>
+<b>TITLE: Play Pinball<br/>
+DESC: Hop into Pinball and play to win<br/>
+DEP: FR1<br/>
+
+<b>ID: FR5</b><br/>
+<b>TITLE: Play Free Flow<br/>
+DESC: Connect the dots and complete the puzzle<br/>
+DEP: FR1<br/>
+
+<b>ID: FR6</b><br/>
+<b>TITLE: Play Picross<br/>
+DESC: Think carefully on this, or else you will find errors in your image<br/>
+DEP: FR1<br/>
+
+<b>ID: FR7</b><br/>
+<b>TITLE: Play Snake<br/>
+DESC: Feed your snake and keep it from breaking free<br/>
+DEP: FR1<br/>
+
+<b>ID: FR8</b><br/>
+<b>TITLE: Play Sudoku<br/>
+DESC: Think and Play on where the numbers are placed correctly<br/>
+DEP: FR1<br/>
+
+<b>ID: FR9</b><br/>
+<b>TITLE: Play Minesweeper<br/>
+DESC: You are the captain of your navy, but you need to navigate yourself away from the mines<br/>
+DEP: FR1<br/>
+
+<b>ID: FR10</b><br/>
+<b>TITLE: Play Checkers<br/>
+DESC: Play against the AI and outsmart your opponent to win<br/>
+DEP: FR1<br/>
+
+<b>ID: FR11</b><br/>
+<b>TITLE: Play Chess<br/>
+DESC: Against the AI, you are the commander of a blazing army<br/>
+DEP: FR1<br/>
+
 == Nonfunctional Requirements ==
 
 <b>ID: NFR1</b><br/>
