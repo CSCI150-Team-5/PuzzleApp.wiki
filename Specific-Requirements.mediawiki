@@ -104,6 +104,11 @@ DEP: FR1<br/>
 DESC: Against the AI, you are the commander of a blazing army<br/>
 DEP: FR1<br/>
 
+<b>ID: FR12</b><br/>
+<b>TITLE: Options<br/>
+DESC: You have the preference to change anything to your liking<br/>
+DEP: FR2-FR11<br/>
+
 == Nonfunctional Requirements ==
 
 <b>ID: NFR1</b><br/>
