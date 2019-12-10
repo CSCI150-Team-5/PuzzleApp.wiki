@@ -45,15 +45,16 @@ Each game will have its own method of user interface with game-specific features
 3.5 Technology - This project will use Unity as a framework for developing both the user interface as well as each of the games, using C# (4). It will be deployed on iOS and Android (13).
 
 == Tools/Technologies ==
-Unity: A C# Script Game Engine that anyone can edit and create game projects <br/>
-Unity Remote 5: An Android app that acts more as a preview of how the final product shall play out <br/>
-Nox: An Andriod emulator for testing without having to load the application on the phone.
-JetBrains IDE: An external IDE that acts similar to Visual Studios, and has communication to Unity Editor.
-Visual Studio: A default IDE from Microsoft that Unity uses often to code up the C# Scripts to make the components work.<br/>
-Discord: A messaging app for gaming/communication, mostly used for discussing ideas outside of the lab and what we need to do for add onto the project.<br/>
-GitHub: An industrial website that collaborates many individual's projects into a single repository.<br/>
-LucidCharts: A website that allows you to create multiple graphs, charts, etc. This application was used for the creation of the UML Sequences Diagrams: Use Cases, Class, and Sequence.<br/> 
-Google: A search engine that allows us to locate many useful resources, like open-source codes, terminologies, documents, and more.<br/>
+* Unity: A C# Script Game Engine that anyone can edit and create game projects
+* Unity Remote 5: An Android app that acts more as a preview of how the final product shall play out
+* Nox: An Andriod emulator for testing without having to load the application on the phone.
+* JetBrains IDE: An external IDE that acts similar to Visual Studios, and has communication to Unity Editor.
+** Visual Studio: A default IDE from Microsoft that Unity uses often to code up the C# Scripts to make the components work.
+** JetBrains: 
+* Discord: A messaging app for gaming/communication, mostly used for discussing ideas outside of the lab and what we need to do for add onto the project.
+* GitHub: An industrial website that collaborates many individual's projects into a single repository.
+* LucidCharts: A website that allows you to create multiple graphs, charts, etc. This application was used for the creation of the UML Sequences Diagrams: Use Cases, Class, and Sequence.
+* Google: A search engine that allows us to locate many useful resources, like open-source codes, terminologies, documents, and more.
 
 == Functional Requirements ==
 <b>ID: FR1</b><br/>
