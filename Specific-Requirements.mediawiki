@@ -138,8 +138,11 @@ DEP: NFR1 <br/>
 
 <b>ID: NFR5</b><br/>
 TITLE: Tetris<br/>
-DESC: <br/>
-DEP: <br/>
+DESC: You have a 10x20 grid canvas to hold your tetrominoes in.<br/>
+You have a total of 7 tetrominoes to work with: I, J, L, O, S, T, and Z.<br/>
+UI buttons are found on the left and right size of the screen while rotation button is located on the bottom most section of the screen.<br/>
+Make sure you keep the stack clean, or else you’ll overfill it and the game is over. <br/>
+DEP: NONE<br/>
 
 <b>ID: NFR6</b><br/>
 TITLE: <br/>
