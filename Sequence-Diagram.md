@@ -1,3 +1,4 @@
-![Image](https://cdn.discordapp.com/attachments/629426754309586965/654051559285456904/Puzzle_App-Sequence_Diagram-Final.png)(https://cdn.discordapp.com/attachments/629426754309586965/654051559285456904/Puzzle_App-Sequence_Diagram-Final.png)
+![Image](https://cdn.discordapp.com/attachments/629426754309586965/654051559285456904/Puzzle_App-Sequence_Diagram-Final.png)(https://camo.githubusercontent.com/29ae070cc8efdc0a45467c3df7728b99aff15221/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3632393432363735343330393538363936352f3635343035313535393238353435363930342f50757a7a6c655f4170702d53657175656e63655f4469616772616d2d46696e616c2e706e67)
 
 The Class diagram can be viewed at:<br/>
+https://www.lucidchart.com/invitations/accept/b0c4219c-237a-4f30-9d0d-a679e4c89a6c
