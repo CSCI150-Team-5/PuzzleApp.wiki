@@ -135,3 +135,53 @@ DEP: NONE<br/>
 TITLE: Language<br/>
 DESC: The computer language that is written to create the games as a whole. All games are written in C#<br/>
 DEP: NFR1 <br/>
+
+<b>ID: NFR5</b><br/>
+TITLE: Tetris<br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR6</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR7</b><br/>
+TITLE: Tetris<br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR8</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR9</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR10</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR11</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR12</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR13</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
+
+<b>ID: NFR14</b><br/>
+TITLE: <br/>
+DESC: <br/>
+DEP: <br/>
