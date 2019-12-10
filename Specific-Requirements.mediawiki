@@ -47,7 +47,7 @@ Each game will have its own method of user interface with game-specific features
 == Tools/Technologies ==
 * Unity: A C# Script Game Engine that anyone can use to edit and create game projects
 * Unity Remote 5: An Android app that acts more as a preview of how the final product shall play out
-* Nox: An Andriod emulator for testing without having to load the application on the phone.
+* Nox: An Android emulator for testing without having to load the application on the phone.
 * JetBrains IDE: An external IDE that acts similar to Visual Studios, and has communication to Unity Editor.
 * Visual Studio: A default IDE from Microsoft that Unity uses often to code up the C# Scripts to make the components work.
 * Discord: A messaging app for gaming/communication, mostly used for discussing ideas outside of the lab and what we need to do for add onto the project.
